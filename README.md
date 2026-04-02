@@ -68,3 +68,11 @@ cjh-playbook/
 3. **新项目启动** — 从 `templates/` 复制对应模板到项目根目录，填写槽位后开始工作
 
 完整教程详见 [guides/GUIDE-how-to-use.md](guides/GUIDE-how-to-use.md)
+
+## 分享给别人
+
+如果同事想用这套规范：
+
+1. **推到 GitLab/GitHub 后 clone**，或直接把文件夹压缩发过去
+2. 改 3 个地方：品牌规范（换成自己的）、Windows 工具路径（换成自己的）、模板默认字段
+3. `core-principles.md` 里的 15 条原则是通用的，不需要改
