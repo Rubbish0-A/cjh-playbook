@@ -48,14 +48,16 @@ Claude Code 配置的 shell 为 **bash**（Git Bash），日常命令遵循 Unix
 
 ## 常用工具路径
 
-| 工具 | 路径 |
+| 工具 | 路径（示例，按自己环境替换） |
 |------|------|
-| Python 3.13 | `C:\Users\issuser\AppData\Local\Programs\Python\Python313\python.exe` |
+| Python 3.13 | `C:\Users\{USER}\AppData\Local\Programs\Python\Python313\python.exe` |
 | Node.js | 系统 PATH 中（`node --version` 验证） |
 | LibreOffice | `C:\Program Files\LibreOffice\program\` |
-| Obsidian vault | `E:\cjh的Obsidian note` |
+| Obsidian vault | `E:\{VAULT_PATH}` |
 | Git Bash | `C:\Program Files\Git\bin\bash.exe` |
-| Claude Code 配置 | `C:\Users\issuser\.claude\` |
+| Claude Code 配置 | `C:\Users\{USER}\.claude\` |
+
+> 将 `{USER}` 替换成你的 Windows 用户名，`{VAULT_PATH}` 替换成你的 Obsidian vault 路径。
 
 ---
 
@@ -63,6 +65,6 @@ Claude Code 配置的 shell 为 **bash**（Git Bash），日常命令遵循 Unix
 
 | 问题 | 解决方法 |
 |------|---------|
-| 路径含空格或中文 | 双引号包裹：`"E:/cjh的Obsidian note"` |
+| 路径含空格或中文 | 双引号包裹：`"E:/Obsidian notes"` |
 | LibreOffice 命令行 | `"C:\Program Files\LibreOffice\program\soffice.exe" --headless --convert-to pdf` |
 | bash 中访问 D 盘 | `/d/` 或 `D:/` 均可 |

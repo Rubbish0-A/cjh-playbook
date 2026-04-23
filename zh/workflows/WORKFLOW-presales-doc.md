@@ -1,7 +1,9 @@
 # WORKFLOW-presales-doc — 售前文档制作
 
 > 售前文档全流程：从需求澄清到终稿交付，6 个 Phase + 3 道门禁 + Fast Track 快速通道。
-> 引用规范：[核心原则](../constraints/core-principles.md) | [品牌规范](../guides/GUIDE-brand-rules.md)
+> 引用规范：[核心原则](../constraints/core-principles.md)
+>
+> 注：如涉及公司品牌规范（名称/定价/竞品口径等商业机密），请使用本地私有规范文件，不纳入本 playbook。
 
 ## 流程总览
 
@@ -52,9 +54,16 @@ PPT / Word / Markdown / 混合 — 明确交付格式后决定后续输出路径
 - 跳过 Phase 4 渲染审查。
 - 交付物必须标记为 **"草稿版"**，后续需复核定稿。
 
+### 问题输入审查（brief 前置）
+
+在写 brief 前先审三层：
+- 用户需求的真实动机是什么？"做 PPT" 背后是投标、汇报还是内部复盘？目的不同叙事完全不同
+- 关键信息（受众、场景、截止时间、参考材料）缺哪些？P0 缺失项未补齐不进 brief
+- 是否存在被忽视的附加约束（竞对限制、客户偏好、合规红线）？
+
 ### 上下文装载
 
-1. 装载品牌规范（如涉及睿动品牌，参见 [GUIDE-brand-rules](../guides/GUIDE-brand-rules.md)）。
+1. 装载公司/品牌规范（如本地有私有规范文件，在对话中引用；不混入本仓库）。
 2. 装载行业背景、客户语气偏好、格式要求。
 3. 确认客户画像：行业、客户类型、受众对象、决策层级、场景目的。
 4. 确认输出约束：页数/字数、版式、参考材料、必须保留内容。
@@ -216,4 +225,3 @@ PPT / Word / Markdown / 混合 — 明确交付格式后决定后续输出路径
 
 > **引用链接**
 > - 核心原则：[constraints/core-principles.md](../constraints/core-principles.md)
-> - 品牌规范：[guides/GUIDE-brand-rules.md](../guides/GUIDE-brand-rules.md)

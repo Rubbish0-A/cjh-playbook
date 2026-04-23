@@ -24,9 +24,9 @@
 ```markdown
 # 示例：CLAUDE.md 中的引用写法
 ## 引用规范
-- Workflow: 读取 D:/cjh-playbook/workflows/WORKFLOW-demo-dev.md 并遵循其流程
-- 品牌规范: 读取 D:/cjh-playbook/guides/GUIDE-brand-rules.md
-- Windows 注意事项: 读取 D:/cjh-playbook/guides/GUIDE-windows-notes.md
+- Workflow: 读取 D:/cjh-playbook/zh/workflows/WORKFLOW-demo-dev.md 并遵循其流程
+- 核心原则: 读取 D:/cjh-playbook/zh/constraints/core-principles.md
+- Windows 注意事项: 读取 D:/cjh-playbook/zh/guides/GUIDE-windows-notes.md
 ```
 
 ### 方式 2：对话中直接告诉 Claude
@@ -36,8 +36,8 @@
 ```
 示例：
 "按我的 playbook 的售前文档流程来做这个 PPT"
-"参考 D:/cjh-playbook/workflows/WORKFLOW-presales-doc.md 的流程来制作方案"
-"这个 Bug 按 D:/cjh-playbook/workflows/WORKFLOW-bugfix.md 的流程来修"
+"参考 D:/cjh-playbook/zh/workflows/WORKFLOW-presales-doc.md 的流程来制作方案"
+"这个 Bug 按 D:/cjh-playbook/zh/workflows/WORKFLOW-bugfix.md 的流程来修"
 ```
 
 ### 方式 3：让 Claude 读取特定文件
@@ -46,9 +46,9 @@
 
 ```
 示例：
-"读一下 D:/cjh-playbook/guides/GUIDE-brand-rules.md，然后检查这份 PPT 的品牌名是否正确"
-"读一下 D:/cjh-playbook/constraints/core-principles.md，对照检查我这段代码"
-"读一下 D:/cjh-playbook/guides/GUIDE-skill-chain.md，告诉我生成 PPT 该用哪个 Skill"
+"读一下 D:/cjh-playbook/zh/constraints/core-principles.md，对照检查我这段代码"
+"读一下 D:/cjh-playbook/zh/guides/GUIDE-skill-chain.md，告诉我生成 PPT 该用哪个 Skill"
+"读一下 D:/cjh-playbook/zh/guides/GUIDE-windows-notes.md，帮我解决路径问题"
 ```
 
 ---
@@ -61,7 +61,6 @@
 | 做客户 Demo / POC | `workflows/WORKFLOW-demo-dev.md` | CLAUDE.md 引用 或 对话指定 |
 | 写代码 / 脚本 / MCP | `workflows/WORKFLOW-solo-dev.md` | CLAUDE.md 引用 或 对话指定 |
 | 修 Bug | `workflows/WORKFLOW-bugfix.md` | CLAUDE.md 引用 或 对话指定 |
-| 检查品牌名写法 | `guides/GUIDE-brand-rules.md` | 让 Claude 读取 |
 | 查 Skill 怎么调 | `guides/GUIDE-skill-chain.md` | 让 Claude 读取 |
 | Windows 环境问题 | `guides/GUIDE-windows-notes.md` | 让 Claude 读取 |
 
